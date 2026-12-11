@@ -1,25 +1,25 @@
-# Overtime — Privacidade e dados locais
+# Overtime — Privacy and Local Data
 
-Escopo: comportamento documentado da versão 0.9.10, com base no código próprio do aplicativo.
+Scope: documented behavior of version 0.9.10, based on the application's own source code.
 
-## Dados no computador
+## Data on your computer
 
-O Overtime utiliza %LOCALAPPDATA%\Overtime para armazenar perfis, binds e sequências configuradas, preferências de aparência, temas, imagens importadas, preferências sonoras, backups de migração e logs de diagnóstico. O portátil usa a mesma pasta.
+Overtime uses `%LOCALAPPDATA%\Overtime` to store profiles, configured binds and sequences, appearance preferences, themes, imported images, sound preferences, migration backups and diagnostic logs. The portable edition uses the same folder.
 
-Os logs registram versão, informações do runtime e do sistema, eventos do motor, erros e métricas como CPU, memória e duração de sessão. Podem conter nomes de ações configuradas ou informações incidentais presentes em mensagens de erro. Não são projetados para registrar a digitação contínua ou o conteúdo de documentos.
+Logs record the version, runtime and system information, engine events, errors and metrics such as CPU, memory and session duration. They may include configured action names or incidental information in error messages. They are not designed to record continuous typing or document contents.
 
-## Captura de entrada
+## Input capture
 
-O programa usa hooks de teclado e mouse para reconhecer binds, capturar teclas quando solicitado e controlar a execução de ações. Isso não equivale a uma auditoria de todas as dependências externas. O código próprio não contém mecanismo de envio automático dos logs ou perfis a um servidor de telemetria.
+The application uses keyboard and mouse hooks to recognize binds, capture keys when requested and control action execution. This does not constitute an audit of every external dependency. The application's own code does not contain a mechanism to automatically send logs or profiles to a telemetry server.
 
-## Conexão externa
+## External connections
 
-O Update Center consulta metadados públicos das releases na API do GitHub na inicialização e quando o usuário solicita uma verificação. A consulta utiliza um identificador de versão do aplicativo no User-Agent e não envia credenciais, perfis ou logs. O GitHub pode processar informações normais da conexão, como endereço IP. Ao abrir uma release ou um link de créditos, o navegador acessa o serviço externo correspondente.
+The Update Center requests public release metadata from the GitHub API at startup and when the user checks for updates. The request includes an application version identifier in the User-Agent and does not send credentials, profiles or logs. GitHub may process ordinary connection information, such as IP addresses. Opening a release page or credits link accesses the corresponding external service in your browser.
 
-Consulte a [política de privacidade do GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-## Controle do usuário
+## User control
 
-Feche o aplicativo para copiar, revisar ou excluir seus dados locais. Excluir a pasta pode apagar configurações e temas. A desinstalação foi projetada para preservar esses dados. Não envie logs ou perfis completos em issues públicas sem revisão.
+Close the application before copying, reviewing or deleting local data. Deleting the folder may remove settings and themes. Uninstallation is designed to preserve that data. Do not share complete logs or profiles in public issues without reviewing them.
 
-Para dúvidas ou correções deste documento, use as [issues](https://github.com/bebellchior/Overtime-/issues).
+For questions or corrections to this document, use [Issues](https://github.com/bebellchior/Overtime-/issues).

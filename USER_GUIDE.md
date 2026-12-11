@@ -1,62 +1,62 @@
-# Overtime — Guia de uso
+# Overtime — User Guide
 
-[Início](README.md) · [FAQ](FAQ.md) · [Privacidade](PRIVACY.md)
+[Home](README.md) · [FAQ](FAQ.md) · [Privacy](PRIVACY.md)
 
-## Instalação
+## Installation
 
-Requisitos da beta 0.9.10: Windows 10 versão 2004 ou posterior, x64. O runtime .NET está incluído.
+Beta 0.9.10 requirements: Windows 10 version 2004 or later, x64. The .NET runtime is included.
 
-1. Abra a [release oficial](https://github.com/bebellchior/Overtime-/releases/tag/v0.9.10).
-2. Baixe o instalador ou o ZIP portátil e confira o SHA-256 conforme o [FAQ](FAQ.md#como-verificar-o-download).
-3. Feche todas as instâncias do Overtime, inclusive na bandeja.
-4. Execute o instalador ou extraia todo o ZIP em uma pasta e abra Overtime.exe.
+1. Open the [official release](https://github.com/bebellchior/Overtime-/releases/tag/v0.9.10).
+2. Download the installer or portable ZIP and verify its SHA-256 checksum as described in the [FAQ](FAQ.md#how-do-i-verify-my-download).
+3. Close all running Overtime instances, including the system tray instance.
+4. Run the installer or extract the entire ZIP to a folder and open Overtime.exe.
 
-A instalação é feita para o usuário atual, sem exigir elevação. Os pacotes não possuem assinatura digital; não ignore alertas de segurança sem verificar a origem do arquivo.
+Installation is per-user and does not require elevation. Packages are not digitally signed; do not ignore security warnings without verifying the file's origin.
 
-## Primeiros passos
+## Getting started
 
-O motor inicia desligado. Na tela principal, escolha um perfil, confira os binds e as ações habilitadas. O botão **ON** ativa o motor; **OFF** desativa. Use somente em aplicativos ou ambientes que autorizam automação.
+The engine starts disabled. On the main screen, select a profile and review its binds and enabled actions. **ON** enables the engine; **OFF** disables it. Use only in applications or environments that permit automation.
 
-| Controle | Função |
+| Control | Function |
 |---|---|
-| ON / OFF | Ativar ou desativar o motor |
-| F6 | Parada de emergência |
-| Barra invertida (\) | Atalho global de ativação/desativação, conforme o layout de teclado |
-| — | Minimizar para a bandeja |
-| Updates | Consultar novas versões |
+| ON / OFF | Enable or disable the engine |
+| F6 | Emergency stop |
+| Backslash | Global engine toggle, depending on keyboard layout |
+| — | Minimize to the system tray |
+| Updates | Check for new versions |
 
-Para encerrar, use o botão × ou a opção de saída na bandeja. Minimizar não significa encerrar. Desative o motor antes de deixar o computador.
+To exit, use the × button or the tray exit option. Minimizing is not the same as exiting. Disable the engine before leaving the computer unattended.
 
-## Perfis e ações
+## Profiles and actions
 
-**General** é a base compartilhada. As ações habilitadas nele são combinadas com as do perfil selecionado. Quando um bind está habilitado nos dois, General tem prioridade. O General não pode ser excluído, mas suas ações podem ser editadas.
+**General** is the shared base profile. Its enabled actions are combined with those of the selected profile. If the same bind is enabled in both, General takes priority. General cannot be deleted, but its actions can be edited.
 
-Use **New profile** para criar um perfil, **Edit actions** para editar e **Delete profile** para excluir um perfil que não seja General. A criação a partir de um perfil especial pode trazer uma cópia de suas ações; confira a lista antes de salvar.
+Use **New profile** to create a profile, **Edit actions** to edit it and **Delete profile** to remove a profile other than General. Creating a profile from a special profile may copy its actions; review the list before saving.
 
-Na tela principal, clique no bind de uma ação para capturar outra tecla ou botão do mouse; Esc cancela. A coluna ON define se a ação participa do perfil. F6 e o atalho global são reservados para controle do motor.
+On the main screen, click an action's bind to capture another keyboard key or mouse button; Esc cancels capture. The ON column determines whether an action participates in the profile. F6 and the global toggle are reserved for engine control.
 
-## Editor visual
+## Visual editor
 
-- **New macro:** cria uma ação.
-- **Set bind:** escolhe o gatilho.
-- **While holding:** repete a sequência enquanto o gatilho estiver pressionado.
-- **Hold key:** mantém uma única saída pressionada até soltar o gatilho.
-- **Once:** executa a sequência uma vez por ativação.
-- **+ Key / + Wait:** adiciona uma ação de tecla ou mouse, ou uma pausa após uma ação.
-- **Edit / Duplicate / Delete:** modifica, duplica ou exclui o item selecionado.
+- **New macro:** create an action.
+- **Set bind:** select the trigger.
+- **While holding:** repeat the sequence while the trigger is held.
+- **Hold key:** hold a single output until the trigger is released.
+- **Once:** run the sequence once per activation.
+- **+ Key / + Wait:** add a keyboard or mouse action, or a pause after an action.
+- **Edit / Duplicate / Delete:** modify, duplicate or remove the selected item.
 
-Arraste os passos para reorganizá-los ou use Alt+Up / Alt+Down. Use nomes únicos e binds habilitados sem duplicatas dentro do perfil. O modo Hold aceita apenas uma saída e nenhuma pausa. Os waits são pausas mínimas, não garantias de precisão do Windows.
+Drag steps to reorder them or use Alt+Up / Alt+Down. Use unique names and avoid duplicate enabled binds within a profile. Hold mode accepts a single output and no waits. Waits are minimum requested pauses, not guarantees of Windows timing precision.
 
-Clique em **Save profile** para confirmar ou **Cancel** para descartar alterações.
+Select **Save profile** to confirm or **Cancel** to discard changes.
 
-## Personalização
+## Customization
 
-Abra **Appearance** para escolher uma cor de destaque, inserir um HEX claro, carregar ou remover um wallpaper, ajustar escurecimento e opacidade, salvar temas e configurar os sons de abertura/fechamento e ativação/desativação. Use **Save settings** para confirmar.
+Open **Appearance** to choose an accent color, enter a light HEX color, import or remove a wallpaper, adjust dimming and opacity, save themes, and configure opening/closing and activation/deactivation sounds. Select **Save settings** to confirm.
 
-## Atualizações e backup
+## Updates and backups
 
-Updates consulta as releases oficiais; o download e a instalação são manuais. Feche o programa antes de atualizar. Faça backup de %LOCALAPPDATA%\Overtime antes de instalar outra versão. O instalador e o portátil compartilham essa pasta. A preservação das configurações em upgrades ainda está em validação.
+Updates checks official releases; downloads and installation are manual. Close the application before updating. Back up `%LOCALAPPDATA%\Overtime` before installing another version. The installer and portable edition share this folder. Settings preservation across upgrades is still being validated.
 
-## Uso responsável
+## Responsible use
 
-O Overtime não garante compatibilidade com todos os aplicativos nem autorização pelas regras de serviços de terceiros. Respeite as regras do ambiente. Para interromper ações, use F6 ou OFF; em caso de falha, encerre o programa e verifique o estado das teclas.
+Overtime does not guarantee compatibility with every application or permission under third-party service rules. Respect the rules of your environment. Use F6 or OFF to interrupt actions; if stopping fails, exit the application and check the state of your keys.

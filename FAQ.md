@@ -1,50 +1,50 @@
-# Overtime — FAQ e solução de problemas
+# Overtime — FAQ and Troubleshooting
 
-[Início](README.md) · [Guia](USER_GUIDE.md)
+[Home](README.md) · [User Guide](USER_GUIDE.md)
 
-## O Overtime é gratuito?
+## Is Overtime free?
 
-Sim. O projeto é distribuído gratuitamente, sem funcionalidades pagas ou anúncios próprios.
+Yes. The project is distributed free of charge, with no paid features or built-in advertising.
 
-## Qual a diferença entre instalador e portátil?
+## What is the difference between the installer and portable edition?
 
-O instalador cria atalhos e registra a instalação para o usuário atual. O ZIP pode ser extraído e executado sem instalação. Ambos utilizam %LOCALAPPDATA%\Overtime para configurações e logs. O portátil não é um ambiente de configuração isolado.
+The installer creates shortcuts and registers the installation for the current user. The ZIP can be extracted and run without installation. Both use `%LOCALAPPDATA%\Overtime` for settings and logs. The portable edition does not isolate its configuration.
 
-## Por que a v0.9.10 mostra RC1?
+## Why does v0.9.10 display RC1?
 
-A release preserva o executável do RC1 aprovado nos testes práticos. A versão numérica é 0.9.10; o rótulo RC1 permanece. O Update Center não considera a mesma versão numérica uma atualização.
+The release preserves the RC1 executable approved in practical testing. The numeric version is 0.9.10; the RC1 label remains. The Update Center does not treat the same numeric version as an update.
 
-## Como verificar o download
+## How do I verify my download?
 
-Baixe SHA256SUMS.txt da mesma release oficial. No PowerShell, na pasta dos downloads, execute:
+Download SHA256SUMS.txt from the same official release. In PowerShell, from the downloads folder, run:
 
 ```powershell
 Get-FileHash .\Overtime_Setup_0.9.10.exe -Algorithm SHA256
 Get-FileHash .\Overtime_Portable_0.9.10.zip -Algorithm SHA256
 ```
 
-Compare o hash do arquivo escolhido com a linha correspondente em SHA256SUMS.txt. Se não coincidir, não execute o arquivo. A coincidência comprova integridade em relação à referência, não identidade do desenvolvedor. Os binários atuais não são assinados digitalmente.
+Compare the hash of your chosen file with the corresponding line in SHA256SUMS.txt. If it differs, do not execute the file. A match verifies integrity relative to the reference, not the developer's identity. Current binaries are not digitally signed.
 
-## Por que o programa ou um antivírus exibe um alerta?
+## Why does the application or my antivirus display a warning?
 
-A aplicação utiliza hooks de entrada e emissão de eventos de teclado e mouse, e os pacotes ainda são unsigned. Um alerta pode ter diferentes causas; não é prova de falso positivo. Verifique a origem, o hash e os resultados da proteção do seu computador. Não desative o antivírus para instalar o Overtime. Se houver dúvida, não execute e abra uma issue.
+The application uses input hooks and emits keyboard and mouse events, and packages are unsigned. Warnings may have different causes; they are not proof of a false positive. Verify the source, checksum and results from your computer's security protection. Do not disable antivirus protection to install Overtime. If uncertain, do not run the file and open an issue.
 
-## Uma ação não funciona
+## An action does not work
 
-Confira se o motor está ativo, se a ação está habilitada, se o bind está configurado e se não existe conflito com General. A versão atual limita a automação a destinos reconhecidos pelo motor; não funciona em qualquer janela. Teste em um ambiente permitido e verifique se a ação para ao trocar o foco. A aceitação do input pelo aplicativo de destino não é garantida.
+Check whether the engine is active, the action is enabled, the bind is configured and no conflict with General exists. The current version limits automation to destinations recognized by the engine; it does not operate in every window. Test in a permitted environment and verify that actions stop when focus changes. Input acceptance by the target application is not guaranteed.
 
-## O motor parou ou uma tecla parece presa
+## The engine stopped or a key appears stuck
 
-Pressione F6, confira o estado OFF e solte as teclas físicas. Se persistir, encerre o Overtime completamente. Não continue a execução se uma saída permanecer ativa. Registre a versão e as etapas para reproduzir a falha em uma issue.
+Press F6, confirm the OFF state and release the physical keys. If the problem persists, exit Overtime completely. Do not continue running it if an output remains active. Record the version and reproduction steps in an issue.
 
-## O Update Center não encontrou uma versão
+## The Update Center could not find a version
 
-Confirme a conexão e consulte [Releases](https://github.com/bebellchior/Overtime-/releases). O checker ignora drafts e compara versões numéricas. Betas publicadas também podem ser identificadas. Downloads e instalação são manuais.
+Check your connection and visit [Releases](https://github.com/bebellchior/Overtime-/releases). The checker ignores drafts and compares numeric versions. Published betas may also be detected. Downloads and installation are manual.
 
-## Como desinstalar ou fazer backup?
+## How do I uninstall or back up Overtime?
 
-Feche a aplicação e use Aplicativos instalados do Windows para remover a instalação. As configurações ficam em %LOCALAPPDATA%\Overtime; copie a pasta antes de atualizar ou remover. A desinstalação foi projetada para manter os dados locais, mas a validação completa ainda está pendente. Para remover dados manualmente, feche o Overtime e exclua a pasta apenas se não precisar mais dos perfis, temas e logs.
+Close the application and use Windows Installed apps to remove the installation. Settings are stored in `%LOCALAPPDATA%\Overtime`; copy the folder before updating or uninstalling. Uninstallation is designed to retain local data, but full validation is pending. To remove data manually, close Overtime and delete the folder only if you no longer need your profiles, themes and logs.
 
-## Como reportar um problema?
+## How do I report a problem?
 
-Abra uma [issue](https://github.com/bebellchior/Overtime-/issues/new/choose) com versão do Overtime, versão do Windows, passos de reprodução, resultado esperado e observado. Se necessário, envie somente trechos relevantes do log, revisados para remover dados pessoais. Não publique credenciais, configurações privadas ou logs completos.
+[Open an issue](https://github.com/bebellchior/Overtime-/issues/new/choose) with the Overtime version, Windows version, reproduction steps, expected result and observed result. If necessary, share only relevant log excerpts after removing personal data. Do not publish credentials, private configurations or complete logs.

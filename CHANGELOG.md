@@ -1,28 +1,28 @@
-# Overtime — Histórico de versões
+# Overtime — Changelog
 
 ## [0.9.10 — Engine Refinement](https://github.com/bebellchior/Overtime-/releases/tag/v0.9.10)
 
-Beta pública.
+Public beta.
 
-- Hooks e agendamento em uma thread dedicada, independente da interface WPF.
-- Revisão de interrupção, propriedade de saídas e encerramento do motor.
-- F6, OFF e cancelamento por perda de foco preservados.
-- Temporizador nominal de 15 ms, intervalos das ações e perfis mantidos.
-- Pacotes com avisos de licenças do CSInputs, .NET e Inno Setup.
-- Mesmo executável RC1 aprovado na validação prática de desktop; o rótulo RC1 permanece.
+- Input hooks and scheduling run on a dedicated thread, independent of the WPF interface.
+- Revised interruption handling, output ownership and engine shutdown.
+- F6, OFF and focus-loss cancellation preserved.
+- Nominal 15 ms timer, action intervals and profiles retained.
+- Packages include CSInputs, .NET and Inno Setup license notices.
+- Same RC1 executable approved in practical desktop validation; the RC1 label remains.
 
-Limitações conhecidas: pacotes sem assinatura digital; precisão sujeita ao Windows; compatibilidade variável por aplicativo; upgrades e desinstalação em validação. A dependência CSInputs utiliza uma API sem confirmação de entrega da saída. O temporizador de alta resolução é experimental e não integra esta release.
+Known limitations: unsigned packages; timing depends on Windows; compatibility varies by application; upgrades and uninstallation are still being validated. The CSInputs dependency uses an API without output delivery acknowledgment. The high-resolution timer is experimental and not included in this release.
 
 ## [0.9.9 — Update Center](https://github.com/bebellchior/Overtime-/releases/tag/v0.9.9)
 
-- Consulta de novas versões e abertura da release oficial após confirmação.
-- Download e instalação manuais.
+- New version discovery and official release page navigation after confirmation.
+- Manual download and installation.
 
-## 0.9.8 — Distribuição beta fechada
+## 0.9.8 — Closed beta distribution
 
-- Instalador Windows e pacote portátil.
+- Windows installer and portable package.
 
 ## 0.9.7.4 — Editor Polish
 
-- Captura direta de binds e reorganização de ações por arrastar e soltar.
-- Barra de título personalizada, edição de perfis existentes e créditos.
+- Direct bind capture and drag-and-drop action reordering.
+- Custom title bar, editing existing profiles and credits.

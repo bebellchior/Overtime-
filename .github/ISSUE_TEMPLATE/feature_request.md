@@ -1,13 +1,13 @@
 ---
-name: Feature request / Sugestão
+name: Feature request
 about: Suggest improvements to the editor, accessibility or usability
 labels: enhancement
 ---
 
-**Problem / Problema:**
+**Problem:**
 
-**Proposed improvement / Sugestão:**
+**Proposed improvement:**
 
-**Why it helps / Benefício:**
+**Why it helps:**
 
 Please do not include personal information or credentials.

@@ -2,46 +2,46 @@
 
 **Precision Engine — Developed by desempate.**
 
-Aplicativo gratuito de automação de teclado e mouse para Windows, com editor visual de perfis e aparência personalizável. Este é o repositório oficial de distribuição; o código-fonte permanece privado.
+A free Windows keyboard and mouse automation utility with a visual profile editor and customizable appearance. This is the official distribution repository; the source code remains private.
 
 ## Download
 
 **[Overtime v0.9.10 — Engine Refinement (beta)](https://github.com/bebellchior/Overtime-/releases/tag/v0.9.10)**
 
-| Arquivo | Finalidade |
+| File | Purpose |
 |---|---|
-| Overtime_Setup_0.9.10.exe | Instalador para o usuário atual |
-| Overtime_Portable_0.9.10.zip | Versão portátil |
-| SHA256SUMS.txt | Verificação de integridade |
+| Overtime_Setup_0.9.10.exe | Per-user installer |
+| Overtime_Portable_0.9.10.zip | Portable edition |
+| SHA256SUMS.txt | Integrity verification |
 
-Requisitos: Windows 10 2004 ou posterior, x64. O runtime .NET está incluído. Os pacotes não são assinados digitalmente. Feche o Overtime antes de atualizar e confira os hashes. O rótulo RC1 na v0.9.10 é esperado.
+Requirements: Windows 10 version 2004 or later, x64. The .NET runtime is included. Packages are not digitally signed. Close Overtime before updating and verify the checksums. The RC1 label in v0.9.10 is expected.
 
-## Funcionalidades
+## Features
 
-- Editor visual de macros com captura de binds e reordenação de ações.
-- Perfis compartilhados e personalizados; modos While holding, Hold key e Once.
-- Aparência Obsidian Silver, temas, wallpapers e feedback sonoro.
-- Minimização para a bandeja e instância única.
-- Controle manual ON/OFF e parada de emergência F6.
-- Motor em thread dedicada na v0.9.10.
-- Update Center com consulta às releases oficiais; download e instalação manuais.
+- Visual macro editor with bind capture and action reordering.
+- Shared and custom profiles; While holding, Hold key and Once modes.
+- Obsidian Silver appearance, themes, wallpapers and sound feedback.
+- System tray minimization and single-instance enforcement.
+- Manual ON/OFF control and F6 emergency stop.
+- Dedicated engine thread in v0.9.10.
+- Update Center checks official releases; downloads and installation are manual.
 
-## Documentação
+## Documentation
 
-| Documento | Conteúdo |
+| Document | Contents |
 |---|---|
-| [Guia de uso](USER_GUIDE.md) | Instalação, controles, editor e personalização |
-| [FAQ](FAQ.md) | Solução de problemas, hashes e backup |
-| [Privacidade](PRIVACY.md) | Dados locais e conexão com GitHub |
-| [Changelog](CHANGELOG.md) | Histórico de versões |
-| [Créditos e licenças](THIRD_PARTY.md) | Componentes de terceiros |
+| [User Guide](USER_GUIDE.md) | Installation, controls, editor and customization |
+| [FAQ](FAQ.md) | Troubleshooting, checksums and backups |
+| [Privacy](PRIVACY.md) | Local data and GitHub connections |
+| [Changelog](CHANGELOG.md) | Version history |
+| [Credits and licenses](THIRD_PARTY.md) | Third-party components |
 
 ## Feedback
 
-Encontrou um problema? Abra uma [issue](https://github.com/bebellchior/Overtime-/issues/new/choose). Informe a versão, o Windows e os passos para reproduzir. Não publique informações pessoais, credenciais ou logs completos.
+Found a problem? [Open an issue](https://github.com/bebellchior/Overtime-/issues/new/choose). Include the Overtime version, Windows version and steps to reproduce. Do not publish personal information, credentials or complete logs.
 
-## Avisos
+## Notices
 
-Overtime está em beta. A compatibilidade depende do aplicativo de destino e das condições do Windows. Use apenas onde automação é permitida. O projeto não garante aprovação por serviços de terceiros.
+Overtime is in beta. Compatibility depends on the target application and Windows conditions. Use only where automation is permitted. The project does not guarantee approval by third-party services.
 
-Distribuição gratuita, sem anúncios próprios ou funcionalidades pagas. Projeto independente, sem afiliação com TGMacro. Consulte os avisos de licença incluídos nos pacotes.
+Free distribution, with no built-in advertising or paid features. An independent project, not affiliated with TGMacro. Refer to the license notices included in the packages.

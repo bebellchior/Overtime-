@@ -1,21 +1,21 @@
 ---
-name: Bug report / Reportar bug
+name: Bug report
 about: Report a reproducible problem with Overtime
 labels: bug
 ---
 
-**Overtime version / Versão:**
+**Overtime version:**
 
 **Windows version:**
 
-**What happened? / O que aconteceu?**
+**What happened?**
 
-**Steps to reproduce / Passos para reproduzir:**
+**Steps to reproduce:**
 1. 
 2. 
 3. 
 
-**Expected result / Resultado esperado:**
+**Expected result:**
 
 **Screenshot or sanitized log (optional):**
 

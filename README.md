@@ -1,23 +1,47 @@
-# Overtime
+# OVERTIME.
 
 **Precision Engine — Developed by desempate.**
 
-Official public distribution repository for Overtime, a Windows desktop input automation utility. Use only where automation is permitted.
+Aplicativo gratuito de automação de teclado e mouse para Windows, com editor visual de perfis e aparência personalizável. Este é o repositório oficial de distribuição; o código-fonte permanece privado.
 
-## Downloads
+## Download
 
-Installers and release notes will be published in [Releases](https://github.com/bebellchior/Overtime-/releases). The first public beta distribution is available: [Overtime v0.9.9 — Update Center](https://github.com/bebellchior/Overtime-/releases/tag/v0.9.9).
+**[Overtime v0.9.10 — Engine Refinement (beta)](https://github.com/bebellchior/Overtime-/releases/tag/v0.9.10)**
 
-Current beta: 0.9.9 (pre-release).
+| Arquivo | Finalidade |
+|---|---|
+| Overtime_Setup_0.9.10.exe | Instalador para o usuário atual |
+| Overtime_Portable_0.9.10.zip | Versão portátil |
+| SHA256SUMS.txt | Verificação de integridade |
 
-## Updates
+Requisitos: Windows 10 2004 ou posterior, x64. O runtime .NET está incluído. Os pacotes não são assinados digitalmente. Feche o Overtime antes de atualizar e confira os hashes. O rótulo RC1 na v0.9.10 é esperado.
 
-Version 0.9.9 introduces in-app update notifications and links to official release pages. Download and installation remain manual. Users of 0.9.8 must install 0.9.9 manually. The update flow is pending end-to-end validation. Verify the publisher and release integrity before installing.
+## Funcionalidades
+
+- Editor visual de macros com captura de binds e reordenação de ações.
+- Perfis compartilhados e personalizados; modos While holding, Hold key e Once.
+- Aparência Obsidian Silver, temas, wallpapers e feedback sonoro.
+- Minimização para a bandeja e instância única.
+- Controle manual ON/OFF e parada de emergência F6.
+- Motor em thread dedicada na v0.9.10.
+- Update Center com consulta às releases oficiais; download e instalação manuais.
+
+## Documentação
+
+| Documento | Conteúdo |
+|---|---|
+| [Guia de uso](USER_GUIDE.md) | Instalação, controles, editor e personalização |
+| [FAQ](FAQ.md) | Solução de problemas, hashes e backup |
+| [Privacidade](PRIVACY.md) | Dados locais e conexão com GitHub |
+| [Changelog](CHANGELOG.md) | Histórico de versões |
+| [Créditos e licenças](THIRD_PARTY.md) | Componentes de terceiros |
 
 ## Feedback
 
-Report reproducible bugs and suggestions through [Issues](https://github.com/bebellchior/Overtime-/issues). Include the application version and Windows version; do not post personal information or credentials.
+Encontrou um problema? Abra uma [issue](https://github.com/bebellchior/Overtime-/issues/new/choose). Informe a versão, o Windows e os passos para reproduzir. Não publique informações pessoais, credenciais ou logs completos.
 
-## Source and credits
+## Avisos
 
-This repository is intended for distribution, not source development. Third-party license notices must accompany distributed binaries.
+Overtime está em beta. A compatibilidade depende do aplicativo de destino e das condições do Windows. Use apenas onde automação é permitida. O projeto não garante aprovação por serviços de terceiros.
+
+Distribuição gratuita, sem anúncios próprios ou funcionalidades pagas. Projeto independente, sem afiliação com TGMacro. Consulte os avisos de licença incluídos nos pacotes.
